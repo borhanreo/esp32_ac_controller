@@ -52,9 +52,13 @@ GND          Ground
    - Copy `lib/config/config.h.example` to `lib/config/config.h`
    - Edit the configuration file with your settings:
    ```cpp
-   #define WIFI_SSID "YourWiFiName"
-   #define WIFI_PASSWORD "YourWiFiPassword"
-   #define AC_BRAND "Samsung"  // Your AC brand
+   
+   const char* ssid = "YOUR_WIFI_SSID";
+   const char* password = "YOUR_WIFI_PASSWORD";
+   const char* mqtt_server = "YOUR_MQTT_BROKER";
+   const int mqtt_port = 8883; // TLS port
+   const char* mqtt_user = "username";
+   const char* mqtt_pass = "password";
    ```
 
 3. **Build and Upload**
